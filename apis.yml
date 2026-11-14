@@ -353,7 +353,7 @@ accessModel:
   - authentication
   - security
   - sandbox
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 position: Consuming
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/capital-one.png
@@ -430,6 +430,12 @@ common:
   url: rate-limits/capital-one-rate-limits.yml
 - type: FinOps
   url: finops/capital-one-finops.yml
+- type: UsageTerms
+  url: terms/capital-one-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/capital-one-privacy-policy.yml
+- type: DataLicense
+  url: data-license/capital-one-data-license.yml
 created: '2024-11-15'
 modified: '2026-07-23'
 description: Capital One is a US money-center bank and financial services company offering
