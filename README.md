@@ -72,7 +72,7 @@ Capital One is a US money-center bank and financial services company offering cr
 
 Everything profiled for Capital One is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/capital-one/](https://apis.io/providers/capital-one/)** — or go straight to one of the APIs or properties below.
 
-### APIs (14)
+### APIs (15)
 
 - [Capital One Account Lookup API](https://apis.io/apis/capital-one/account-lookup-api/) — The Capital One Account Lookup API is a DevExchange product that lets approved partners resolve and retrieve consumer account information such as balances,…
 - [Capital One Authorizations API](https://apis.io/apis/capital-one/authorizations-api/) — The Capital One Authorizations API lets approved partners programmatically validate and authorize financial transactions against Capital One's platform in…
@@ -88,10 +88,29 @@ Everything profiled for Capital One is published on APIs.io rather than in this 
 - [Capital One Real-Time Proactive Prescreen API](https://apis.io/apis/capital-one/real-time-proactive-prescreen-api/) — The Capital One Real-Time Proactive Prescreen API lets approved partners assess consumer creditworthiness in real time to support targeted, pre-screened…
 - [Capital One Retrieve Consumer Bank Products API](https://apis.io/apis/capital-one/retrieve-consumer-bank-products-api/) — The Capital One Retrieve Consumer Bank Products API lets approved partners access information about a consumer's Capital One banking products such as credit…
 - [Capital One Shop with Rewards API](https://apis.io/apis/capital-one/shop-with-rewards-api/) — The Capital One Shop with Rewards API lets partners integrate Capital One credit card reward points and benefits into online shopping experiences, so…
+- [Capital One API](https://apis.io/apis/capital-one/capital-one-api/) — Capital One API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [GetCreditCardsECommerceFraudPreventionAdditionalTransactionD](https://apis.io/schemas/capital-one/capital-one-get-credit-cards-ecommerce-fraud-prevention-additional-transaction-d/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Capital One Context](https://apis.io/jsonld/capital-one/capital-one-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Capital One API Rules](https://apis.io/rules/capital-one/capital-one-rules/)
 
 #### Security (3)
 
