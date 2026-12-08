@@ -66,7 +66,7 @@
 
 Capital One is a US money-center bank and financial services company offering credit cards, checking and savings accounts, loans, and auto financing. Through the Capital One DevExchange developer program the bank publishes a catalog of partner-facing production APIs for account lookup, transaction authorizations, credit offers, customer transactions, credit card applications, auto financing, proactive prescreen, partner account summary, shop with rewards, and public key sharing for client authentication. Access is secured with OAuth 2.0 and a public sandbox supports pre-production integration, with production access gated behind partner approval. Developer documentation is HTML-only (the portal is a single-page app); Capital One does not publish downloadable OpenAPI specifications. As an FDX member, Capital One also supports consumer-permissioned open-finance data access through aggregators in the US voluntary open-banking context.
 
-**Areas:** Auto Finance · Authorization · Banking · Credit Cards · Credit Offers · DevExchange · Financial Services · FDX · Open Banking · Authentication · Payments · Rewards
+**Areas:** Auto Finance · Authorization · Banking · Credit Cards · Credit Offers · Dev Exchange · Financial Services · FDX · Open Banking · OAuth · Payments · Rewards
 
 ## Capital One on APIs.io
 
@@ -92,12 +92,6 @@ Everything profiled for Capital One is published on APIs.io rather than in this 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/capital-one/](https://apis.io/graphqls/capital-one/capital-one-graphql/)
 
 #### Security (3)
 
@@ -141,16 +135,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 32.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 57.1 |
-| Access clarity | 32.9 |
+| Access clarity | 42.6 |
 
 **Agent readiness 3.1** — human-only
 
@@ -175,6 +169,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.7** — Banking & Open Finance
 
